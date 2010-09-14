@@ -2,8 +2,6 @@ h1. Welcome to the UnityREPL wiki!
 
 h2. Some quick demo videos 
 
-__All videos are from the master branch.__
-
 * *A real-world example, from Hordes of Orcs/iPhone -- changing a set of assets to refer to another asset.* ".mov":http://github.com/downloads/MrJoy/UnityREPL/UnityREPL_RealWorldExample.mov
 
 * When you're editing snippets of code, you can use tab/shift-tab to indent/unindent either a line, or a block and it all plays fine with things like 'Select All', and cut/copy/paste. ".mov":http://github.com/downloads/MrJoy/UnityREPL/UnityREPL_CodeEditorWidget.mov
