@@ -2,7 +2,7 @@ h1. Welcome to the UnityREPL wiki!
 
 h2. Some quick demo videos 
 
-__All videos are from the Unity3 branch.__
+__All videos are from the master branch.__
 
 * *A real-world example, from Hordes of Orcs/iPhone -- changing a set of assets to refer to another asset.* ".mov":http://github.com/downloads/MrJoy/UnityREPL/UnityREPL_RealWorldExample.mov
 
