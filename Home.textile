@@ -2,9 +2,9 @@ h1. Welcome to the UnityREPL wiki!
 
 h2. Some quick demo videos
 
-* *A real-world example, from Hordes of Orcs/iPhone — changing a set of assets to refer to another asset.* ".mov":http://github.com/downloads/MrJoy/UnityREPL/UnityREPL_RealWorldExample.mov
+* *A real-world example, from Hordes of Orcs/iPhone — changing a set of assets to refer to another asset.* ".mp4":http://mrjoy.com/assets/media/unityrepl/UnityREPL_RealWorldExample.mp4
 
-* When you’re editing snippets of code, you can use tab/shift-tab to indent/unindent either a line, or a block and it all plays fine with things like ‘Select All’, and cut/copy/paste. ".mov":http://github.com/downloads/MrJoy/UnityREPL/UnityREPL_CodeEditorWidget.mov
-* Using it as an overpowered calculator — ever wanted to just quickly explore the math behind some quaternion logic just to double-check yourself real quick? Note that the variables survive across multiple snippets of code… ".mov":http://github.com/downloads/MrJoy/UnityREPL/UnityREPL_Calculator.mov
-* Here’s something a bit more heavy-duty: Creating game objects in the scene, selecting some objects, saving the selection as a variable, and then referring to that variable in code. ".mov":http://github.com/downloads/MrJoy/UnityREPL/UnityREPL_Variables.mov
-* What if you just can’t remember the method signature for an API call, and you don’t want to go digging in the docs? Whatever you return gets pretty-printed, and if it’s a type you get a nice C# style output of its members. ".mov":http://github.com/downloads/MrJoy/UnityREPL/UnityREPL_Reflection.mov
+* When you’re editing snippets of code, you can use tab/shift-tab to indent/unindent either a line, or a block and it all plays fine with things like ‘Select All’, and cut/copy/paste. ".mp4":http://mrjoy.com/assets/media/unityrepl/UnityREPL_CodeEditorWidget.mp4
+* Using it as an overpowered calculator — ever wanted to just quickly explore the math behind some quaternion logic just to double-check yourself real quick? Note that the variables survive across multiple snippets of code… ".mp4":http://mrjoy.com/assets/media/unityrepl/UnityREPL_Calculator.mp4
+* Here’s something a bit more heavy-duty: Creating game objects in the scene, selecting some objects, saving the selection as a variable, and then referring to that variable in code. ".mp4":http://mrjoy.com/assets/media/unityrepl/UnityREPL_Variables.mp4
+* What if you just can’t remember the method signature for an API call, and you don’t want to go digging in the docs? Whatever you return gets pretty-printed, and if it’s a type you get a nice C# style output of its members. ".mp4":http://mrjoy.com/assets/media/unityrepl/UnityREPL_Reflection.mp4
